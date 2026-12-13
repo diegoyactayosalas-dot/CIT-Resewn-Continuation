@@ -10,7 +10,7 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - name: Descomprimir proyecto
-        run: unzip -o hablandohvds-src.zip
+        run: unzip -o CIT Resewn Continuation-src.zip
       - uses: actions/setup-java@v4
         with:
           distribution: temurin
@@ -22,5 +22,5 @@ jobs:
         run: gradle build
       - uses: actions/upload-artifact@v4
         with:
-          name: hablandohvds-mod
-          path: build/libs/hablandohvds-1.0.0.jar
+          name: CIT Resewn Continuation-mod
+          path: build/libs/CIT Resewn Continuation-1.0.0.jar
