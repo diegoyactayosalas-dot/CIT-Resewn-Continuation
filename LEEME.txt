@@ -1,0 +1,4 @@
+HABLANDOHVDS - Minecraft 1.21.11 - Fabric
+Si hay otro jugador a menos de 20 bloques y tu mano secundaria esta vacia,
+pone un totem de tu hotbar en la mano secundaria.
+El .jar sale como hablandohvds-1.0.0.jar.
